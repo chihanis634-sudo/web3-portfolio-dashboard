@@ -1,0 +1,36 @@
+{
+  "wallet": {
+    "network": "Ethereum Mainnet"
+  },
+
+  "tokens": [
+    { "symbol": "ETH", "name": "Ethereum", "amount": "1.542" },
+    { "symbol": "USDT", "name": "Tether USD", "amount": "234.50" },
+    { "symbol": "USDC", "name": "USD Coin", "amount": "120.00" },
+    { "symbol": "MATIC", "name": "Polygon", "amount": "540.33" }
+  ],
+
+  "nfts": [
+    {
+      "image": "https://bafybeicc6h6a5lmjptt2fnqnhgyp5ejtqbyhl5t7sqq3bqgccv45swgk44.ipfs.nftstorage.link/",
+      "title": "Cyber Ape #411",
+      "collection": "Cyber Apes"
+    },
+    {
+      "image": "https://bafybeibzgn5u5cfc6e2e5qzcqs25pnlbwqguwjqtr5af7avnh3a5w5z2y4.ipfs.nftstorage.link/",
+      "title": "Meta Warrior #122",
+      "collection": "Meta Warriors"
+    },
+    {
+      "image": "https://bafybeiawe3vihxpcxfafii4pnhp3f5bah54t7gr6j6ghkljysqzslc4m5y.ipfs.nftstorage.link/",
+      "title": "Galaxy Birds #98",
+      "collection": "Galaxy Birds"
+    }
+  ],
+
+  "activity": [
+    { "type": "Received", "hash": "0x12ac...34bd", "amount": "+0.45 ETH" },
+    { "type": "Sent", "hash": "0x98ff...44aa", "amount": "-30 USDT" },
+    { "type": "Minted", "hash": "0xaa12...1fc3", "amount": "NFT #411" }
+  ]
+}

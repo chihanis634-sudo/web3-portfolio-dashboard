@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web3 Portfolio Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>Web3 Portfolio Dashboard</h1>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <!-- WALLET INFO -->
+    <section class="wallet-section">
+        <h2>Wallet Info</h2>
+        <p><strong>Address:</strong> <span id="walletAddress">Loading...</span></p>
+        <p><strong>Network:</strong> <span id="networkName">Ethereum Mainnet</span></p>
+    </section>
+
+    <!-- TOKENS -->
+    <section class="token-section">
+        <h2>Your Tokens</h2>
+        <div id="tokenList"></div>
+    </section>
+
+    <!-- NFTS -->
+    <section class="nft-section">
+        <h2>Your NFTs</h2>
+        <div id="nftList" class="nft-grid"></div>
+    </section>
+
+    <!-- RECENT ACTIVITY -->
+    <section class="activity-section">
+        <h2>Recent Activity</h2>
+        <ul id="activityList"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
